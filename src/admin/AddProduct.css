@@ -1,0 +1,35 @@
+.custom{
+  color: #222 !important;
+  border: 1px solid #0a0909b0 !important;
+  text-shadow: #222 !important;
+  /* background-color: #ddd !important; */
+   /* align-items: center; */
+   background-color: lightcyan;
+}
+
+.icon-style {
+  font-size: 16px;
+  border: 1px solid  #0a0909b0 !important;
+  /* background-color: #ccc !important; */
+  
+}
+
+.card{
+  align-items: center;
+ 
+}
+/*  table css product */
+.table-no-wrap th,
+.table-no-wrap td {
+  white-space: nowrap;      
+  overflow: hidden;            
+  text-overflow: ellipsis;   
+  max-width: 110px;          
+}
+
+.table-no-wrap {
+  width: 100%;
+  table-layout: auto;
+}
+
+

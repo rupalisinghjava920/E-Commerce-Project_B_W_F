@@ -1,0 +1,46 @@
+.forgot-password{
+    text-align: end;
+    margin-bottom: 10px;
+}
+
+.no-underline{
+   text-decoration: none !important;
+}
+
+.input-text {
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+   
+}
+
+.custom-input {
+  /* background-color: rgb(247, 240, 240) !important; */
+  color: #222 !important;
+  border: 2px solid #a3bad4 !important;
+  font-size: 0.9rem;      
+  padding: 4px 8px;      
+  height: 35px; 
+}
+
+label {
+    font-size: 0.85rem;     
+}
+
+button.btn-primary {
+    font-size: 0.9rem;      
+    padding: 4px 8px;      
+}
+
+.custom-input:focus {
+  /* background-color: #ffffff !important; */
+  /* border-color: #080808 !important; */
+  box-shadow: 0 0 5px rgba(30, 144, 255, 0.5) !important;
+}
+
+
+.social-icons{
+  padding: 2px;
+   display: 'flex'
+}
